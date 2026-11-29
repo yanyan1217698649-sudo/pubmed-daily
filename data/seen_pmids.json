@@ -3016,19 +3016,16 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43103743/",
       "doi": "10.1016/j.ajt.2026.11.019"
+    },
+    "43106878": {
+      "date": "2026-11-29",
+      "title": "Estimated cumulative exposure to lead, cadmium, and nickel and clinical biomarker alterations among shipyard and office workers in Thailand's Eastern Economic Corridor.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106878/",
+      "doi": "10.1016/j.toxrep.2026.102379"
     }
   },
   "history": [
-    {
-      "date": "2026-09-26",
-      "pmids": [
-        "42790108",
-        "42797725",
-        "42792250",
-        "42797681",
-        "42787939"
-      ]
-    },
     {
       "date": "2026-09-27",
       "pmids": [
@@ -3511,6 +3508,12 @@
       "pmids": [
         "43103345",
         "43103743"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "pmids": [
+        "43106878"
       ]
     }
   ]
