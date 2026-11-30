@@ -3023,19 +3023,37 @@
       "score": 12,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43106878/",
       "doi": "10.1016/j.toxrep.2026.102379"
+    },
+    "43110106": {
+      "date": "2026-11-30",
+      "title": "Comparative analysis of injury biomarkers in a 3D microphysiological system (MPS) and in 2D cell culture with human immortalized proximal tubules cells (RPTEC/Tert1) for early kidney toxicity assessments.",
+      "score": 11,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110106/",
+      "doi": "10.1016/j.tox.2026.154645"
+    },
+    "43110025": {
+      "date": "2026-11-30",
+      "title": "Neonatal Exposure to F-53B Impairs the Intestinal Mucus Barrier and Enhances Susceptibility to Enteric Pathogens.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43110025/",
+      "doi": "10.1016/j.envpol.2026.129621"
+    },
+    "43107961": {
+      "date": "2026-11-30",
+      "title": "Pancreatic cancer risk factors across behavioral, metabolic, clinical, genetic, environmental, and social domains: a scoping review.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43107961/",
+      "doi": "10.1186/s12885-026-16945-9"
+    },
+    "43109826": {
+      "date": "2026-11-30",
+      "title": "Corrigendum to \"Role of FXR/PPARγ pathway mediated fatty acid oxidation in acute kidney injury induced by cadmium in rats\" [Ecotoxicol. Environ. Saf. 310 (2026) 119761].",
+      "score": 7,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43109826/",
+      "doi": "10.1016/j.ecoenv.2026.121113"
     }
   },
   "history": [
-    {
-      "date": "2026-09-27",
-      "pmids": [
-        "42800621",
-        "42800692",
-        "42793007",
-        "42795624",
-        "42799294"
-      ]
-    },
     {
       "date": "2026-09-28",
       "pmids": [
@@ -3514,6 +3532,15 @@
       "date": "2026-11-29",
       "pmids": [
         "43106878"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "pmids": [
+        "43110106",
+        "43110025",
+        "43107961",
+        "43109826"
       ]
     }
   ]
