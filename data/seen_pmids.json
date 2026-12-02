@@ -3051,17 +3051,23 @@
       "score": 7,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43109826/",
       "doi": "10.1016/j.ecoenv.2026.121113"
+    },
+    "43117108": {
+      "date": "2026-12-02",
+      "title": "Screening Environmental Toxicants for Neurodevelopmental Disorders Using a hPSC-Based Mitochondrial Redox Biosensor.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117108/",
+      "doi": "10.1021/acs.est.6c08598"
+    },
+    "43117016": {
+      "date": "2026-12-02",
+      "title": "Lead Biomarkers for Lead Exposure Monitoring Across Different Groups: A Systematic Meta-Analysis.",
+      "score": 8,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117016/",
+      "doi": "10.1002/tox.70215"
     }
   },
   "history": [
-    {
-      "date": "2026-09-28",
-      "pmids": [
-        "42801899",
-        "42802011",
-        "42800294"
-      ]
-    },
     {
       "date": "2026-09-29",
       "pmids": [
@@ -3541,6 +3547,13 @@
         "43110025",
         "43107961",
         "43109826"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "pmids": [
+        "43117108",
+        "43117016"
       ]
     }
   ]
