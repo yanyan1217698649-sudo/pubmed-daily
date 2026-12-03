@@ -3065,15 +3065,30 @@
       "score": 8,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43117016/",
       "doi": "10.1002/tox.70215"
+    },
+    "43120831": {
+      "date": "2026-12-03",
+      "title": "Toward revising Korea's occupational blood-lead regulations for lead-exposed workers: associations between blood lead levels and biological markers in Korean National Environmental Health Survey (KoNEHS) cycles 3-5 (2015-2023).",
+      "score": 13,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120831/",
+      "doi": "10.35371/aoem.2026.38.e43"
+    },
+    "43120190": {
+      "date": "2026-12-03",
+      "title": "Prenatal Arsenic Exposure is Associated with Kidney Injury and Activation of the PERK-eIF2α-ATF4 Axis in Male Mouse Offspring.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43120190/",
+      "doi": "10.1007/s12011-026-05392-z"
+    },
+    "43125078": {
+      "date": "2026-12-03",
+      "title": "MoodTOX: A Multiscale Interpretable Graph Neural Network for Out-of-Distribution Multiorgan Toxicity Prediction.",
+      "score": 8,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43125078/",
+      "doi": "10.1021/acs.est.6c09774"
     }
   },
   "history": [
-    {
-      "date": "2026-09-29",
-      "pmids": [
-        "42806268"
-      ]
-    },
     {
       "date": "2026-09-30",
       "pmids": [
@@ -3554,6 +3569,14 @@
       "pmids": [
         "43117108",
         "43117016"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "pmids": [
+        "43120831",
+        "43120190",
+        "43125078"
       ]
     }
   ]
