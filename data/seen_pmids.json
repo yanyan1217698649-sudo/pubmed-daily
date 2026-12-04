@@ -3086,19 +3086,44 @@
       "score": 8,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43125078/",
       "doi": "10.1021/acs.est.6c09774"
+    },
+    "43129204": {
+      "date": "2026-12-04",
+      "title": "Single-cell and immunotoxicogenomic analyses reveal epithelial-immune interactions and candidate hub genes potentially linking DEHP exposure with endometriosis.",
+      "score": 18,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43129204/",
+      "doi": "10.3389/fimmu.2026.1907696"
+    },
+    "43127831": {
+      "date": "2026-12-04",
+      "title": "Pollution Status and Ecotoxicological Effects of Bisphenol A Alternatives in Aquatic Environments: A Comprehensive Review.",
+      "score": 13,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43127831/",
+      "doi": "10.1002/wer.70699"
+    },
+    "43134967": {
+      "date": "2026-12-04",
+      "title": "Multi-organ damage, organ selectivity, and combined pollution effects of ferroptosis induced by environmental toxins in animals.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43134967/",
+      "doi": "10.3389/fvets.2026.2024399"
+    },
+    "43137135": {
+      "date": "2026-12-04",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "score": 11,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43137135/",
+      "doi": "10.1002/alz71965_003935"
+    },
+    "43136139": {
+      "date": "2026-12-04",
+      "title": "Enhanced phytochemical composition and reduced heavy metal accumulation in germinated red kidney beans through silver nanoparticle treatment.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43136139/",
+      "doi": "10.1002/jsfa.71066"
     }
   },
   "history": [
-    {
-      "date": "2026-09-30",
-      "pmids": [
-        "42809972",
-        "42807872",
-        "42810259",
-        "42807448",
-        "42810262"
-      ]
-    },
     {
       "date": "2026-10-01",
       "pmids": [
@@ -3577,6 +3602,16 @@
         "43120831",
         "43120190",
         "43125078"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "pmids": [
+        "43129204",
+        "43127831",
+        "43134967",
+        "43137135",
+        "43136139"
       ]
     }
   ]
