@@ -3121,19 +3121,16 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43136139/",
       "doi": "10.1002/jsfa.71066"
+    },
+    "43138663": {
+      "date": "2026-12-05",
+      "title": "Diosmin in drug-induced kidney injury: Immunopharmacological mechanisms and computational target profiling.",
+      "score": 16,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43138663/",
+      "doi": "10.1016/j.intimp.2026.117661"
     }
   },
   "history": [
-    {
-      "date": "2026-10-01",
-      "pmids": [
-        "42815658",
-        "42812597",
-        "42814260",
-        "42815322",
-        "42815190"
-      ]
-    },
     {
       "date": "2026-10-02",
       "pmids": [
@@ -3612,6 +3609,12 @@
         "43134967",
         "43137135",
         "43136139"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "pmids": [
+        "43138663"
       ]
     }
   ]
