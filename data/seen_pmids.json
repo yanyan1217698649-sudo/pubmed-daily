@@ -3128,19 +3128,30 @@
       "score": 16,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43138663/",
       "doi": "10.1016/j.intimp.2026.117661"
+    },
+    "43142392": {
+      "date": "2026-12-06",
+      "title": "Fisetin protects Sodium arsenite- and Bisphenol A-induced nephrotoxicity through the involvement of the Nrf2/SIRT1 and p-NF-κB p65/TNF-α axis in rats.",
+      "score": 20,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142392/",
+      "doi": "10.1007/s00210-026-06157-0"
+    },
+    "43142868": {
+      "date": "2026-12-06",
+      "title": "Integrated computational multi-omics and in vitro validation identify candidate targets linking PET microplastics to Alzheimer's neuroinflammation.",
+      "score": 7,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43142868/",
+      "doi": "10.1016/j.envint.2026.110597"
+    },
+    "43143669": {
+      "date": "2026-12-06",
+      "title": "Linking micro- and nanoplastic hepatic signatures to immune reprogramming along the MASH-to-HCC continuum: development and cross-cohort validation of a transcriptomic signature.",
+      "score": 7,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143669/",
+      "doi": "10.21037/tgh-2026-0176"
     }
   },
   "history": [
-    {
-      "date": "2026-10-02",
-      "pmids": [
-        "42822936",
-        "42819301",
-        "42818007",
-        "42821027",
-        "42820077"
-      ]
-    },
     {
       "date": "2026-10-03",
       "pmids": [
@@ -3615,6 +3626,14 @@
       "date": "2026-12-05",
       "pmids": [
         "43138663"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "pmids": [
+        "43142392",
+        "43142868",
+        "43143669"
       ]
     }
   ]
