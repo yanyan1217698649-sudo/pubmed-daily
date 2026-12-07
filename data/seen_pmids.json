@@ -3149,15 +3149,16 @@
       "score": 7,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43143669/",
       "doi": "10.21037/tgh-2026-0176"
+    },
+    "43145418": {
+      "date": "2026-12-07",
+      "title": "Prenatal BPA exposure is associated with a sex-stratified TF-RBP-Ccar1 splicing regulatory network, purkinje cell layer alterations, and transcriptomic concordance with PTEN I135L cerebellar organoid models.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145418/",
+      "doi": "10.1186/s13062-026-00980-4"
     }
   },
   "history": [
-    {
-      "date": "2026-10-03",
-      "pmids": [
-        "42825974"
-      ]
-    },
     {
       "date": "2026-10-04",
       "pmids": [
@@ -3634,6 +3635,12 @@
         "43142392",
         "43142868",
         "43143669"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "pmids": [
+        "43145418"
       ]
     }
   ]
