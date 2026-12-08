@@ -3156,15 +3156,44 @@
       "score": 14,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145418/",
       "doi": "10.1186/s13062-026-00980-4"
+    },
+    "43147626": {
+      "date": "2026-12-08",
+      "title": "Berberine Attenuates Cadmium-Induced Nephrotoxicity Via Modulation of Endoplasmic Reticulum Stress, Inflammation, and Nrf2/HO-1 Pathway.",
+      "score": 17,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147626/",
+      "doi": "10.1093/mam/ozag138"
+    },
+    "43152460": {
+      "date": "2026-12-08",
+      "title": "Engineered Macrophages Attenuate Chronic Cadmium-Induced Renal Injury through a Noninjurious Metabolic Pathway.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152460/",
+      "doi": "10.1021/acsbiomaterials.6c01801"
+    },
+    "43150129": {
+      "date": "2026-12-08",
+      "title": "Sex-specific effects of early-life arsenic exposure on body weight, arsenic metabolism, and gut microbiome stability in C57BL/6J mice.",
+      "score": 13,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150129/",
+      "doi": "10.1186/s40168-026-02535-1"
+    },
+    "43148217": {
+      "date": "2026-12-08",
+      "title": "Responses of fish gill cell populations to primary and photo-transformed secondary sunscreen-derived microplastics.",
+      "score": 11,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148217/",
+      "doi": "10.1016/j.jhazmat.2026.144448"
+    },
+    "43150089": {
+      "date": "2026-12-08",
+      "title": "Potential modification by climate factors of the association between air pollution and dynapenic abdominal obesity across CKM stages 0-3: a machine learning-based cohort study.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150089/",
+      "doi": "10.1186/s12889-026-29550-z"
     }
   },
   "history": [
-    {
-      "date": "2026-10-04",
-      "pmids": [
-        "42828838"
-      ]
-    },
     {
       "date": "2026-10-05",
       "pmids": [
@@ -3641,6 +3670,16 @@
       "date": "2026-12-07",
       "pmids": [
         "43145418"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "pmids": [
+        "43147626",
+        "43152460",
+        "43150129",
+        "43148217",
+        "43150089"
       ]
     }
   ]
