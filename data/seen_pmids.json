@@ -3191,17 +3191,30 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150089/",
       "doi": "10.1186/s12889-026-29550-z"
+    },
+    "43155938": {
+      "date": "2026-12-09",
+      "title": "Identification of Sensitive Concentration-Associated Pathways and Cells in Zebrafish Gills upon Sunscreen-Derived Microplastic Exposure.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43155938/",
+      "doi": "10.1021/acs.est.6c07886"
+    },
+    "43157587": {
+      "date": "2026-12-09",
+      "title": "Hypoxia and microcirculation in acute pancreatitis: from clinical signals to multiorgan failure.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157587/",
+      "doi": "10.3389/fmed.2026.2005852"
+    },
+    "43150232": {
+      "date": "2026-12-09",
+      "title": "Integrating Spatiotemporal Single-Cell Toxicogenomics into Adverse Outcome Pathway Development for Advancing Molecular Toxicology.",
+      "score": 7,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150232/",
+      "doi": "10.1021/acs.est.6c09081"
     }
   },
   "history": [
-    {
-      "date": "2026-10-05",
-      "pmids": [
-        "42817229",
-        "42822638",
-        "42810055"
-      ]
-    },
     {
       "date": "2026-10-07",
       "pmids": [
@@ -3680,6 +3693,14 @@
         "43150129",
         "43148217",
         "43150089"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "pmids": [
+        "43155938",
+        "43157587",
+        "43150232"
       ]
     }
   ]
