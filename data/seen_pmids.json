@@ -3212,16 +3212,30 @@
       "score": 7,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43150232/",
       "doi": "10.1021/acs.est.6c09081"
+    },
+    "43160359": {
+      "date": "2026-12-11",
+      "title": "Epigenetic age acceleration is associated with specific contaminant mixtures and sexual maturity in common dolphins (Delphinus delphis).",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43160359/",
+      "doi": "10.1016/j.envpol.2026.129727"
+    },
+    "43162571": {
+      "date": "2026-12-11",
+      "title": "Post-translational modification crosstalk and systems-level network failure in neurodegeneration.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43162571/",
+      "doi": "10.1016/j.ibneur.2026.11.008"
+    },
+    "43162117": {
+      "date": "2026-12-11",
+      "title": "Detoxification versus toxification: herb-herb interactions in Realgar-Indigo naturalis Formula alter arsenic disposition in juvenile rats.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43162117/",
+      "doi": "10.1080/01480545.2026.2773743"
     }
   },
   "history": [
-    {
-      "date": "2026-10-07",
-      "pmids": [
-        "42838884",
-        "42837932"
-      ]
-    },
     {
       "date": "2026-10-08",
       "pmids": [
@@ -3701,6 +3715,14 @@
         "43155938",
         "43157587",
         "43150232"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "pmids": [
+        "43160359",
+        "43162571",
+        "43162117"
       ]
     }
   ]
