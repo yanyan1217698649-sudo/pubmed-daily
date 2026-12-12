@@ -3233,19 +3233,23 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43162117/",
       "doi": "10.1080/01480545.2026.2773743"
+    },
+    "43171369": {
+      "date": "2026-12-12",
+      "title": "Network toxicology combined with single-cell transcriptomics and immune profiling unravels mechanisms of bisphenol a-driven recurrent pregnancy loss.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171369/",
+      "doi": "10.1371/journal.pone.0364337"
+    },
+    "43171144": {
+      "date": "2026-12-12",
+      "title": "Association of Blood Lead and End-Stage Kidney Disease in U.S. Adults.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171144/",
+      "doi": "10.2215/CJN.0000001271"
     }
   },
   "history": [
-    {
-      "date": "2026-10-08",
-      "pmids": [
-        "42842346",
-        "42843001",
-        "42841671",
-        "42840869",
-        "42845118"
-      ]
-    },
     {
       "date": "2026-10-09",
       "pmids": [
@@ -3723,6 +3727,13 @@
         "43160359",
         "43162571",
         "43162117"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "pmids": [
+        "43171369",
+        "43171144"
       ]
     }
   ]
