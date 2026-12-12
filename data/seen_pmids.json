@@ -3247,6 +3247,27 @@
       "score": 12,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171144/",
       "doi": "10.2215/CJN.0000001271"
+    },
+    "43172991": {
+      "date": "2026-12-12",
+      "title": "Liver and Kidney Mineral and Heavy Metal Analyses in Eastern Box Turtles (Terrapene carolina carolina) in North Carolina, USA.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43172991/",
+      "doi": "10.7589/JWD-D-25-00131"
+    },
+    "43176046": {
+      "date": "2026-12-12",
+      "title": "Integrative Analysis of Predicted 2-Methoxyethyl 4-Acetylbenzoate Targets in Breast Cancer and Clinical Associations of EGFR Expression.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176046/",
+      "doi": "10.3390/ijms272310608"
+    },
+    "43176300": {
+      "date": "2026-12-12",
+      "title": "Tissue Distribution of Chromium and Essential Metal Dyshomeostasis in Young, Middle-Aged, and Geriatric Rats Following a 90-Day Exposure via Drinking Water.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176300/",
+      "doi": "10.3390/ijms272310862"
     }
   },
   "history": [
@@ -3733,7 +3754,10 @@
       "date": "2026-12-12",
       "pmids": [
         "43171369",
-        "43171144"
+        "43171144",
+        "43172991",
+        "43176046",
+        "43176300"
       ]
     }
   ]
