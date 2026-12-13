@@ -3268,19 +3268,16 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176300/",
       "doi": "10.3390/ijms272310862"
+    },
+    "43176858": {
+      "date": "2026-12-13",
+      "title": "Phytochemical Modulators of Mitochondrial Bioenergetics: Mechanistic Insights into Plant-Derived Compounds as Countermeasures Against Environmental Toxicant-Induced Organelle Dysfunction.",
+      "score": 8,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176858/",
+      "doi": "10.3390/molecules31234426"
     }
   },
   "history": [
-    {
-      "date": "2026-10-09",
-      "pmids": [
-        "42848225",
-        "42850723",
-        "42849766",
-        "42849692",
-        "42849086"
-      ]
-    },
     {
       "date": "2026-10-10",
       "pmids": [
@@ -3758,6 +3755,12 @@
         "43172991",
         "43176046",
         "43176300"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "pmids": [
+        "43176858"
       ]
     }
   ]
