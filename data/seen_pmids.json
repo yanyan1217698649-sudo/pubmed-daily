@@ -3275,18 +3275,30 @@
       "score": 8,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43176858/",
       "doi": "10.3390/molecules31234426"
+    },
+    "43187015": {
+      "date": "2026-12-15",
+      "title": "Peroxiredoxin 1 and phthalate-associated gene signatures in pterygium fibrosis: a multi-omics association study.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43187015/",
+      "doi": "10.1016/j.envpol.2026.129763"
+    },
+    "43186702": {
+      "date": "2026-12-15",
+      "title": "Leveraging Xenopus to model the effects of polyethylene terephthalate microplastic water contaminants on macrophage function and antiviral immunity.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186702/",
+      "doi": "10.1016/j.impact.2026.100662"
+    },
+    "43183103": {
+      "date": "2026-12-15",
+      "title": "Device-derived polysulfone and microplastic profile alterations during hemodialysis.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43183103/",
+      "doi": "10.1093/ndt/gfag279"
     }
   },
   "history": [
-    {
-      "date": "2026-10-10",
-      "pmids": [
-        "42852524",
-        "42854375",
-        "42853351",
-        "42852147"
-      ]
-    },
     {
       "date": "2026-10-11",
       "pmids": [
@@ -3761,6 +3773,14 @@
       "date": "2026-12-13",
       "pmids": [
         "43176858"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "pmids": [
+        "43187015",
+        "43186702",
+        "43183103"
       ]
     }
   ]
