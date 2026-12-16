@@ -3303,6 +3303,27 @@
       "score": 10,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43189272/",
       "doi": "10.3389/fneph.2026.1919226"
+    },
+    "43195931": {
+      "date": "2026-12-16",
+      "title": "Perfluoroalkyl Substances and Diabetic Kidney Disease in Youth with Type 2 Diabetes: A Proof-of-Concept Translational Computational Toxicology Study.",
+      "score": 16,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43195931/",
+      "doi": "10.1016/j.nexres.2026.102607"
+    },
+    "43193033": {
+      "date": "2026-12-16",
+      "title": "Contaminant fate in alternative protein matrices: partitioning, biotransformation and process-driven chemistry.",
+      "score": 15,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43193033/",
+      "doi": "10.1016/j.foodres.2026.121324"
+    },
+    "43193676": {
+      "date": "2026-12-16",
+      "title": "Comprehensive developmental and reproductive toxicity assessment of perfluoroheptanoic acid in rats: an extended one-generation reproductive toxicity study.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43193676/",
+      "doi": "10.1007/s00204-026-04674-8"
     }
   },
   "history": [
@@ -3786,6 +3807,9 @@
     {
       "date": "2026-12-16",
       "pmids": [
+        "43195931",
+        "43193033",
+        "43193676",
         "43189272"
       ]
     }
