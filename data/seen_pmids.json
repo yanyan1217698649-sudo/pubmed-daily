@@ -3296,16 +3296,16 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43183103/",
       "doi": "10.1093/ndt/gfag279"
+    },
+    "43189272": {
+      "date": "2026-12-16",
+      "title": "The missing exposure in kidney health research: why herbal medicine use should be investigated in Somalia.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43189272/",
+      "doi": "10.3389/fneph.2026.1919226"
     }
   },
   "history": [
-    {
-      "date": "2026-10-11",
-      "pmids": [
-        "42858774",
-        "42858833"
-      ]
-    },
     {
       "date": "2026-10-12",
       "pmids": [
@@ -3781,6 +3781,12 @@
         "43187015",
         "43186702",
         "43183103"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "pmids": [
+        "43189272"
       ]
     }
   ]
