@@ -3324,16 +3324,23 @@
       "score": 14,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43193676/",
       "doi": "10.1007/s00204-026-04674-8"
+    },
+    "43198832": {
+      "date": "2026-12-17",
+      "title": "Cr(VI) induces nephrotoxicity by promoting ferroptosis through the ATF4/CTH/GSH axis and ATF4/HSPA5/GPX4 axis.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43198832/",
+      "doi": "10.1016/j.cbi.2026.112479"
+    },
+    "43198830": {
+      "date": "2026-12-17",
+      "title": "Chronic Fumonisin B1 Exposure Promotes Clear Cell Renal Cell Carcinoma Progression via Mitochondrial ROS-NRF2-Mediated Redox Adaptation.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43198830/",
+      "doi": "10.1016/j.cbi.2026.112477"
     }
   },
   "history": [
-    {
-      "date": "2026-10-12",
-      "pmids": [
-        "42861259",
-        "42860217"
-      ]
-    },
     {
       "date": "2026-10-13",
       "pmids": [
@@ -3811,6 +3818,13 @@
         "43193033",
         "43193676",
         "43189272"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "pmids": [
+        "43198832",
+        "43198830"
       ]
     }
   ]
