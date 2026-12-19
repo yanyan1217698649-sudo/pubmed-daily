@@ -3373,16 +3373,30 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43205758/",
       "doi": "10.1016/j.envpol.2026.129779"
+    },
+    "43213066": {
+      "date": "2026-12-19",
+      "title": "Abstract Supplement: Drug Development.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43213066/",
+      "doi": "10.1002/alz71969_001461"
+    },
+    "43210339": {
+      "date": "2026-12-19",
+      "title": "Copper, Zinc, and Cadmium Accumulation in Lambs Grazing Standard and Diverse Pastures Under Contemporary and Regenerative Management: Trace Element Implications of Regenerative Agriculture.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43210339/",
+      "doi": "10.1007/s12011-026-05460-4"
+    },
+    "43210080": {
+      "date": "2026-12-19",
+      "title": "Climate change: an emerging major driver of kidney disease?",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43210080/",
+      "doi": "10.1093/ndt/gfag282"
     }
   },
   "history": [
-    {
-      "date": "2026-10-14",
-      "pmids": [
-        "42869363",
-        "42867580"
-      ]
-    },
     {
       "date": "2026-10-15",
       "pmids": [
@@ -3863,6 +3877,14 @@
         "43202392",
         "43207310",
         "43205758"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "pmids": [
+        "43213066",
+        "43210339",
+        "43210080"
       ]
     }
   ]
