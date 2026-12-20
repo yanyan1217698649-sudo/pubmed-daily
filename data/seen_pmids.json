@@ -3394,18 +3394,30 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43210080/",
       "doi": "10.1093/ndt/gfag282"
+    },
+    "43216411": {
+      "date": "2026-12-20",
+      "title": "The oxidative stress toxicity of polycyclic aromatic sulfur heterocycles: A multi-scale analysis from single cells to population cells.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43216411/",
+      "doi": "10.1016/j.jhazmat.2026.144552"
+    },
+    "43216443": {
+      "date": "2026-12-20",
+      "title": "Glyphosate in the food web: A 50-year review of detection, organ contamination, and bioaccumulation.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43216443/",
+      "doi": "10.1016/j.ecoenv.2026.121202"
+    },
+    "43216434": {
+      "date": "2026-12-20",
+      "title": "Trace metal concentrations (Cu, Cd, Pb and Zn) and potential ecological influences in four sea turtle species from the northeastern coast of Brazil.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43216434/",
+      "doi": "10.1016/j.marpolbul.2026.120702"
     }
   },
   "history": [
-    {
-      "date": "2026-10-15",
-      "pmids": [
-        "42874982",
-        "42874876",
-        "42871276",
-        "42874323"
-      ]
-    },
     {
       "date": "2026-10-16",
       "pmids": [
@@ -3885,6 +3897,14 @@
         "43213066",
         "43210339",
         "43210080"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "pmids": [
+        "43216411",
+        "43216443",
+        "43216434"
       ]
     }
   ]
