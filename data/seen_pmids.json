@@ -3415,19 +3415,44 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43216434/",
       "doi": "10.1016/j.marpolbul.2026.120702"
+    },
+    "43222749": {
+      "date": "2026-12-22",
+      "title": "Essential and non-essential trace elements in endemic, endangered Hector's dolphins (Cephalorhynchus hectori) in Aotearoa New Zealand.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43222749/",
+      "doi": "10.1016/j.marpolbul.2026.120728"
+    },
+    "43225145": {
+      "date": "2026-12-22",
+      "title": "Plastic-related chemical exposures remodel the tumor microenvironment in triple-negative breast cancer: an integrative network toxicology, multi-omics, machine-learning, and mechanistic study.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43225145/",
+      "doi": "10.3389/ftox.2026.1912938"
+    },
+    "43224294": {
+      "date": "2026-12-22",
+      "title": "Residential proximity to chemical plants and the risk of diabetic microvascular complications independent of air pollution: a prospective cohort study.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43224294/",
+      "doi": "10.1186/s12889-026-29227-7"
+    },
+    "43225399": {
+      "date": "2026-12-22",
+      "title": "Metal accumulation potential of the rabbit pinworm Passalurus ambiguus (Rudolphi, 1819) infecting domestic rabbits (Oryctolagus cuniculus).",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43225399/",
+      "doi": "10.2478/helm-2026-0021"
+    },
+    "43223540": {
+      "date": "2026-12-22",
+      "title": "Spatiotemporal Patterns, Gonadal Effects, and Biological Mitigation of Nanoplastics in Leiocassis longirostris.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43223540/",
+      "doi": "10.1002/jat.70540"
     }
   },
   "history": [
-    {
-      "date": "2026-10-16",
-      "pmids": [
-        "42880058",
-        "42880493",
-        "42883351",
-        "42883084",
-        "42883568"
-      ]
-    },
     {
       "date": "2026-10-18",
       "pmids": [
@@ -3905,6 +3930,16 @@
         "43216411",
         "43216443",
         "43216434"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "pmids": [
+        "43222749",
+        "43225145",
+        "43224294",
+        "43225399",
+        "43223540"
       ]
     }
   ]
