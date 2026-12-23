@@ -3450,17 +3450,23 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43223540/",
       "doi": "10.1002/jat.70540"
+    },
+    "43228972": {
+      "date": "2026-12-23",
+      "title": "Sulfur dioxide exposure is associated with kidney dysfunction and creatinine abnormalities in Chinese patients with cardiovascular disease or hypertension.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43228972/",
+      "doi": "10.1186/s12872-026-06685-w"
+    },
+    "43224234": {
+      "date": "2026-12-23",
+      "title": "Chronic kidney disease of unknown aetiology in the US adult population: evidence from NHANES.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43224234/",
+      "doi": "10.1186/s12882-026-05321-1"
     }
   },
   "history": [
-    {
-      "date": "2026-10-18",
-      "pmids": [
-        "42892292",
-        "42892262",
-        "42892536"
-      ]
-    },
     {
       "date": "2026-10-21",
       "pmids": [
@@ -3940,6 +3946,13 @@
         "43224294",
         "43225399",
         "43223540"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "pmids": [
+        "43228972",
+        "43224234"
       ]
     }
   ]
