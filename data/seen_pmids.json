@@ -3464,19 +3464,23 @@
       "score": 9,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43224234/",
       "doi": "10.1186/s12882-026-05321-1"
+    },
+    "43233660": {
+      "date": "2026-12-24",
+      "title": "Targeting lipid and energy metabolism: Dendrobium officinale polysaccharides attenuate nephrotoxicity induced by co-exposure to polystyrene microplastics and hexavalent chromium.",
+      "score": 19,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43233660/",
+      "doi": "10.1016/j.jhazmat.2026.144517"
+    },
+    "43235436": {
+      "date": "2026-12-24",
+      "title": "Multi-omics profiling coupled with SHAP analysis and molecular dynamics simulation identifies PIM1 as a therapeutic target in PET-MPs-associated gastric cancer.",
+      "score": 11,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235436/",
+      "doi": "10.1186/s40246-026-01056-0"
     }
   },
   "history": [
-    {
-      "date": "2026-10-21",
-      "pmids": [
-        "42901464",
-        "42902292",
-        "42901468",
-        "42902226",
-        "42898561"
-      ]
-    },
     {
       "date": "2026-10-22",
       "pmids": [
@@ -3953,6 +3957,13 @@
       "pmids": [
         "43228972",
         "43224234"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "pmids": [
+        "43233660",
+        "43235436"
       ]
     }
   ]
