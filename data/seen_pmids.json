@@ -3478,15 +3478,44 @@
       "score": 11,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43235436/",
       "doi": "10.1186/s40246-026-01056-0"
+    },
+    "43240851": {
+      "date": "2026-12-25",
+      "title": "Biochemical Pathways of Fluoride-Induced Nephrotoxicity: Disruption of Metabolism, Ion Transport, and Inflammation.",
+      "score": 17,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43240851/",
+      "doi": "10.1016/j.biochi.2026.12.019"
+    },
+    "43240433": {
+      "date": "2026-12-25",
+      "title": "Protective effects of Acacia senegal gum against copper sulfate-induced nephrotoxicity in male rats.",
+      "score": 17,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43240433/",
+      "doi": "10.1016/j.tice.2026.104301"
+    },
+    "43237576": {
+      "date": "2026-12-25",
+      "title": "Decoding acrolein-driven prostate cancer pathogenesis: REXO2 identification through single-cell multi-omics and computational modeling.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43237576/",
+      "doi": "10.1080/07853890.2026.2776842"
+    },
+    "43238707": {
+      "date": "2026-12-25",
+      "title": "Differential Urinary Metabolic and Oxidative-Stress Responses to Phthalate Exposure in Children with and Without Autism Spectrum Disorder: Considerations for Renal-Excretion-Driven Bias in Xenobiotic Biomonitoring.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43238707/",
+      "doi": "10.3390/jox16080238"
+    },
+    "43238702": {
+      "date": "2026-12-25",
+      "title": "Micro- and Nanoplastics in Maintenance Hemodialysis.",
+      "score": 8,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43238702/",
+      "doi": "10.3390/jox16080233"
     }
   },
   "history": [
-    {
-      "date": "2026-10-22",
-      "pmids": [
-        "42900011"
-      ]
-    },
     {
       "date": "2026-10-23",
       "pmids": [
@@ -3964,6 +3993,16 @@
       "pmids": [
         "43233660",
         "43235436"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "pmids": [
+        "43240851",
+        "43240433",
+        "43237576",
+        "43238707",
+        "43238702"
       ]
     }
   ]
