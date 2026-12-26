@@ -3513,16 +3513,16 @@
       "score": 8,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43238702/",
       "doi": "10.3390/jox16080233"
+    },
+    "43241838": {
+      "date": "2026-12-26",
+      "title": "Subchronic lead and cadmium co-exposure amplifies oxidative stress and hepatorenal injury despite metallothionein-1 induction in Wistar rats.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43241838/",
+      "doi": "10.1016/j.toxlet.2026.113251"
     }
   },
   "history": [
-    {
-      "date": "2026-10-23",
-      "pmids": [
-        "42904351",
-        "42907963"
-      ]
-    },
     {
       "date": "2026-10-24",
       "pmids": [
@@ -4003,6 +4003,12 @@
         "43237576",
         "43238707",
         "43238702"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "pmids": [
+        "43241838"
       ]
     }
   ]
