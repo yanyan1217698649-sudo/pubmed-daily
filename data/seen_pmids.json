@@ -3527,16 +3527,16 @@
       "score": 13,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43242842/",
       "doi": "10.1016/j.jhazmat.2026.144605"
+    },
+    "43223110": {
+      "date": "2026-12-28",
+      "title": "Integrated network toxicology and molecular dynamics suggest sex-dependent tissue accumulation and divergent toxicity risks of PFOA, PFOS and 6:2 Cl-PFESA with implications for health risk assessment.",
+      "score": 9,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43223110/",
+      "doi": "10.1016/j.ecoenv.2026.121203"
     }
   },
   "history": [
-    {
-      "date": "2026-10-25",
-      "pmids": [
-        "42926367",
-        "42925465"
-      ]
-    },
     {
       "date": "2026-10-26",
       "pmids": [
@@ -4012,6 +4012,12 @@
       "date": "2026-12-27",
       "pmids": [
         "43242842"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "pmids": [
+        "43223110"
       ]
     }
   ]
