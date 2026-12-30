@@ -3548,19 +3548,30 @@
       "score": 10,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43249814/",
       "doi": "10.3389/fpubh.2026.1987038"
+    },
+    "43253444": {
+      "date": "2026-12-30",
+      "title": "Integrative transcriptomic analysis identifies shared stress-response and epithelial identity programs between CdCl2-induced renal tubular injury and clear cell renal cell carcinoma.",
+      "score": 17,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43253444/",
+      "doi": "10.1371/journal.pone.0353444"
+    },
+    "43253205": {
+      "date": "2026-12-30",
+      "title": "Per- and Polyfluoroalkyl Substances and the Kidney.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43253205/",
+      "doi": "10.34067/KID.0000001517"
+    },
+    "43255040": {
+      "date": "2026-12-30",
+      "title": "[ANKRA2 and CRIP3: potential causal genes and therapeutic targets for presbycusis].",
+      "score": 7,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43255040/",
+      "doi": "10.3760/cma.j.cn115330-20260106-00007"
     }
   },
   "history": [
-    {
-      "date": "2026-10-27",
-      "pmids": [
-        "42931643",
-        "42933738",
-        "42933280",
-        "42934433",
-        "42933882"
-      ]
-    },
     {
       "date": "2026-10-28",
       "pmids": [
@@ -4033,6 +4044,14 @@
       "pmids": [
         "43245415",
         "43249814"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "pmids": [
+        "43253444",
+        "43253205",
+        "43255040"
       ]
     }
   ]
