@@ -3569,19 +3569,23 @@
       "score": 7,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43255040/",
       "doi": "10.3760/cma.j.cn115330-20260106-00007"
+    },
+    "43259334": {
+      "date": "2026-12-31",
+      "title": "The mechanism of action of CYP4B1 macromolecule and methylparaben in lung adenocarcinoma (LUAD): prevention of metabolic health diseases.",
+      "score": 11,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43259334/",
+      "doi": "10.1080/13813455.2026.2781960"
+    },
+    "43258276": {
+      "date": "2026-12-31",
+      "title": "Near-complete mineralization of perfluoroalkyl carboxylic acids via electro-reduction/electro-oxidation: understanding the role of atomic hydrogen.",
+      "score": 10,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43258276/",
+      "doi": "10.1016/j.watres.2026.127581"
     }
   },
   "history": [
-    {
-      "date": "2026-10-28",
-      "pmids": [
-        "42939685",
-        "42941754",
-        "42945601",
-        "42940024",
-        "42945667"
-      ]
-    },
     {
       "date": "2026-10-29",
       "pmids": [
@@ -4052,6 +4056,13 @@
         "43253444",
         "43253205",
         "43255040"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "pmids": [
+        "43259334",
+        "43258276"
       ]
     }
   ]
