@@ -3583,19 +3583,37 @@
       "score": 10,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43258276/",
       "doi": "10.1016/j.watres.2026.127581"
+    },
+    "43263388": {
+      "date": "2027-01-01",
+      "title": "Potential association between diethylene glycol dibenzoate exposure and clear cell renal cell carcinoma: Evidence from network toxicology, machine learning, and in vitro assays.",
+      "score": 17,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43263388/",
+      "doi": "10.1016/j.taap.2026.118159"
+    },
+    "43261261": {
+      "date": "2027-01-01",
+      "title": "Prenatal Exposure to Bisphenols and Phthalates and Longitudinal Kidney Size in Early Childhood: A Cohort Study in New York City.",
+      "score": 14,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43261261/",
+      "doi": "10.1016/j.xkme.2026.101594"
+    },
+    "43262469": {
+      "date": "2027-01-01",
+      "title": "Upcycling Agricultural and Food Industry Side-Flows Into Nutritious Food Products: A Chemical Risk Assessment Approach.",
+      "score": 12,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262469/",
+      "doi": "10.1111/1750-3841.71778"
+    },
+    "43263426": {
+      "date": "2027-01-01",
+      "title": "PCB-77 Disrupts Epigenetic Regulation, Gut Homeostasis, and Neurotransmission in Honeybees.",
+      "score": 8,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43263426/",
+      "doi": "10.1016/j.envpol.2026.129855"
     }
   },
   "history": [
-    {
-      "date": "2026-10-29",
-      "pmids": [
-        "42949901",
-        "42951528",
-        "42951041",
-        "42951169",
-        "42952571"
-      ]
-    },
     {
       "date": "2026-10-30",
       "pmids": [
@@ -4063,6 +4081,15 @@
       "pmids": [
         "43259334",
         "43258276"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "pmids": [
+        "43263388",
+        "43261261",
+        "43262469",
+        "43263426"
       ]
     }
   ]
